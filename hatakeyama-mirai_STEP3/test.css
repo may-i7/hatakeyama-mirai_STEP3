@@ -153,7 +153,7 @@ button:hover {
 }
 
 footer {
-    background-color: #00704a;
+    background-color: hwb(160 0% 84%);
     color: white;
     text-align: center;
     padding: 20px 0;
